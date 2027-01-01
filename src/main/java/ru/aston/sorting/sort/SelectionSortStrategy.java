@@ -1,4 +1,4 @@
-package ru.aston.sorting.app.sort;
+package ru.aston.sorting.sort;
 
 import java.util.Comparator;
 import java.util.List;

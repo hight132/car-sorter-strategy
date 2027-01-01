@@ -1,4 +1,4 @@
-package ru.aston.sorting.app.sort;
+package ru.aston.sorting.sort;
 
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
